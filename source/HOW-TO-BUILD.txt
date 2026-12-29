@@ -1,0 +1,7 @@
+zero-rpm-off.exe was built from zero-rpm-off.c and AMD's ADLX SDK
+(https://github.com/GPUOpen-LibrariesAndSDKs/ADLX, MIT license) with:
+
+  echo "#include <windows.h>" > shim/Windows.h
+  zig cc -target x86_64-windows-gnu -O2 -Wl,--subsystem,windows -I shim -I ADLX \
+    -o zero-rpm-off.exe zero-rpm-off.c \
+    ADLX/SDK/ADLXHelper/Windows/C/ADLXHelper.c ADLX/SDK/Platform/Windows/WinAPIs.c
