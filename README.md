@@ -1,4 +1,4 @@
-# Zero-RPM-in-AMD-Adrenaline
+# Zero-RPM-in-AMD-Adrenaline SOLVED
 This script adresses the issue using And Adrenalin and e.g. rx9070xt and FanControl.
 
 The problem is that they both try to control the fans resulting in high fan revs boosts.
