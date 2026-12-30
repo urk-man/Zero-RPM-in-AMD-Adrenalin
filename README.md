@@ -8,4 +8,4 @@ But often Zero RPM is enabled by itself.
 
 This script keeps Zero RPM disabled  checking it every 2 minutes making Adrenalin ad FanControl work well together.
 
-Download the zip file from the green codebox.
+Download the zip file from the green codebox or from release box
